@@ -130,6 +130,8 @@ We will walk through each section and every question in detail in the steps that
 
 > 🚨 **Important: Choose your location carefully.** Your **location selection** will automatically populate the subsidiary field, or in some cases you will have the option to [choose a subsidiary (Question 3)](tab:questionnaire:q3-subsidiary), which is tied to the cost centers used for financial coding. Selecting the wrong location will result in the purchase being coded to the wrong entity or cost center, which causes downstream issues during invoice processing, financial reporting, and month-end close — and will require corrections that delay payment.
 
+> 🚨 **Entity/Locations Questions:** For anyone with entity/locations questions, please refer to the [Site Coding Matrix](https://docs.google.com/spreadsheets/d/1vh7O_Ccdjnh96eYY0eMpPcsT4Pbd3NXAvLGqQQi1eHg/edit?gid=1720546610#gid=1720546610) in our FS Company Entity Structure first!
+
 **Not sure which location to select?**
 
 - **As the requester**, you should **know which location this purchase is intended for** — this is the site or office that will receive, use, or benefit from the goods or services being purchased.
